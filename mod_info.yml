@@ -1,8 +1,8 @@
 mod_info:
   title: |
-    ###TITLE###
+    Inlaid Lamps Redux
   summary: |
-    ###DESC###
+    Adds a lamp that you can embed into the floor. Ideally used in combination with Electric Tiles.
   description_file: README.md
   attach_source_link: true
   license: default_gnugplv3

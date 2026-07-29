@@ -1,7 +1,7 @@
 {
-  "name": "###NAME###",
-  "title": "###TITLE###",
-  "description": "###DESC###",
+  "name": "inlaid-lamps-redux",
+  "title": "Inlaid Lamps Redux",
+  "description": "Adds a lamp that you can embed into the floor. Ideally used in combination with Electric Tiles.",
   "author": "QuingKhaos",
   "homepage": "https://discord.gg/SYmkaDjFCt",
   "version": "1.0.0",
@@ -9,7 +9,6 @@
   "dependencies": [
     "base >= 2.0.77",
 
-    "khaosbash >= 1.2.0",
     "khaoslib >= 1.18.0"
   ],
   "package": {
